@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f0f4f8;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #04652F;
+}
+
+.header h1 {
+  color: #006633;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.campo label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.campo input,
+.campo select {
+  padding: 10px 14px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+  border-color: #04652F;
+}
+
+
+.campo input.ng-invalid.ng-touched,
+.campo select.ng-invalid.ng-touched {
+  border-color: #e53935;
+}
+
+
+.erro {
+  color: #e53935;
+  font-size: 0.82rem;
+  margin-top: 4px;
+}
+
+
+.campo-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.campo-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #04652F;
+  cursor: pointer;
+}
+
+.campo input[name="outraCidade"] {
+  margin-top: 10px;
+}
+
+.campo-checkbox label {
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.campo-checkbox .erro {
+  width: 100%;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background-color: #04652F;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+  background-color: #04652F;
+}
+
+button[type="submit"]:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.resumo {
+  text-align: center;
+  padding: 20px;
+}
+
+.resumo h2 {
+  color: #04652F;
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+.resumo p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 12px;
+  text-align: left;
+  background: #f0f4f8;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+
+.resumo strong {
+  color: #006633;
+}
+
+.header img {
+  width: 200px;
+  margin-bottom: 10px;
+}
